@@ -40,6 +40,8 @@
   <a href="#documentation">Docs</a>
 </p>
 
+🎉 **News (Dec 2026)** — Our paper *CacheRoute: Enabling KVCache-based Knowledge Injection and Sharing across LLM Systems* has been accepted at **IEEE INFOCOM 2027**! If you use CacheRoute in your research, please cite our paper.
+
 > [!IMPORTANT]
 > **Modern v1 environment:** for CUDA 13 / PyTorch 2.11 / vLLM 0.25.1 / LMCache 0.5.2, use the [complete v1 end-to-end guide](doc/quickstart_v1.md) and the [v1 image/environment guide](env/docker/cu130/README.md). The existing deployment content below remains the legacy stable path; do not mix its YAML/offloading commands with the LMCache MP startup interface.
 
